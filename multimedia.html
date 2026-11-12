@@ -1,90 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NA | PORTFOLIO</title>
-    <link rel="icon" href="assets/logo/logo.png" type="image/png">
-    <link rel="stylesheet" href="style.css">
-<script>
-        // If they didn't start at the home page, instantly redirect them
-        if (!sessionStorage.getItem('enteredThroughHome')) {
-            window.location.replace('index.html');
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKKI ANDAYA | Multimedia</title>
+  <meta name="description" content="Nikki Andaya — photo editing and multimedia portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <script>
+    /* Runs before the page paints: first-visit intro + smooth cross-page transitions where supported */
+    (function () {
+      var d = document.documentElement;
+      try { if (!sessionStorage.getItem("na-intro")) { d.classList.add("show-intro"); sessionStorage.setItem("na-intro", "1"); } } catch (e) {}
+      if ("onpagereveal" in window) d.classList.add("vt");
+    })();
+  </script>
 </head>
-<body class="page-multimedia">
+<body data-page="multimedia">
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="intro" aria-hidden="true">
+    <img class="intro-logo" src="images/logo.png" alt="">
+    <div class="intro-name"><span style="--i:0">N</span><span style="--i:1">I</span><span style="--i:2">K</span><span style="--i:3">K</span><span style="--i:4">I</span><span class="gap"></span><span style="--i:6">A</span><span style="--i:7">N</span><span style="--i:8">D</span><span style="--i:9">A</span><span style="--i:10">Y</span><span style="--i:11">A</span></div>
+    <div class="intro-bar"></div>
+    <p class="intro-sub">Sculpture · Painting · Digital</p>
+  </div>
 
-    <header class="header">
-        <a href="index.html" class="header-logo">
-            <img src="assets/logo/logo.png" alt="My Logo">
-            <span class="logo-text">NIKKI AZEL</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="about.html">ABOUT</a></li>
-            <li><a href="photos.html">PHOTOS</a></li>
-            <li><a href="multimedia.html" class="active">MULTIMEDIA</a></li>
-        </ul>
-    </header>
-
-    <main class="snap-container">
-        <section class="snap-section" id="multimedia-dash">
-            <div class="section-bg-overlay" id="bg-overlay-dash"></div>
-            <div class="vignette"></div>
-            
-            <div class="category-grid" id="mm-category-grid">
-                <div class="category-header-wrapper">
-                    <img src="assets/icons/icon-tablet.png" alt="Multimedia" class="category-main-icon">
-                    <div class="section-badge dashboard-badge">MULTIMEDIA CATEGORIES</div>
-                </div>
-
-                <a href="#studio-arts" class="cat-item" data-category="studio"><div class="cat-icon-no-circle"><img src="assets/icons/icon-sculpture.png" alt="Studio"></div><span class="cat-title">STUDIO ARTS</span></a>
-                <a href="#graphic" class="cat-item" data-category="graphic"><div class="cat-icon-no-circle"><img src="assets/icons/icon-painting.png" alt="Graphic"></div><span class="cat-title">GRAPHIC</span></a>
-                <a href="#video" class="cat-item" data-category="video"><div class="cat-icon-no-circle"><img src="assets/icons/icon-video.png" alt="Video"></div><span class="cat-title">VIDEO</span></a>
-            </div>
-        </section>
-
-        <section class="snap-section" id="studio-arts">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-sculpture.png" class="gallery-icon" alt="Icon">
-                <h2>STUDIO ARTS</h2>
-            </div>
-            <div class="gallery-grid" id="studio-gallery"></div> 
-        </section>
-
-        <section class="snap-section has-gallery" id="graphic">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-painting.png" class="gallery-icon" alt="Icon">
-                <h2>GRAPHIC</h2>
-            </div>
-            <div class="masonry-grid" id="graphic-gallery"></div>
-        </section>
-
-        <section class="snap-section has-gallery" id="video">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-video.png" class="gallery-icon" alt="Icon">
-                <h2>VIDEO</h2>
-            </div>
-            <div class="video-grid">
-                <a href="https://drive.google.com/file/d/1xUOENY7twR0dfjxNNxqkz6fVdhkTdD8g/view?usp=drive_link" target="_blank" class="video-item"><img src="assets/photos/video/v-1.jpg" alt="Video 1"></a>
-                <a href="https://drive.google.com/file/d/1oDRqSoS8VwAId5CoLkXSmqcTboIK1iiG/view?usp=drive_link" target="_blank" class="video-item"><img src="assets/photos/video/v-2.jpg" alt="Video 2"></a>
-                <a href="https://drive.google.com/file/d/1WFwDFb3wuUv1blBbQgBIfewBBko9NLO8/view?usp=drive_link" target="_blank" class="video-item"><img src="assets/photos/video/v-3.jpg" alt="Video 3"></a>
-            </div>
-        </section>
-
-        <footer class="footer footer-section">PORTFOLIO 2026</footer>
-    </main>
-
-    <div class="lightbox" id="gallery-lightbox"><img src="" alt="View" class="lightbox-img"></div>
-    
-    <nav class="floating-nav" id="floating-nav">
-        <a href="#studio-arts"><img src="assets/icons/icon-sculpture.png" class="float-icon" alt="Studio"></a>
-        <div class="separator"></div>
-        <a href="#graphic"><img src="assets/icons/icon-painting.png" class="float-icon" alt="Graphic"></a>
-        <div class="separator"></div>
-        <a href="#video"><img src="assets/icons/icon-video.png" class="float-icon" alt="Video"></a>
+  <header class="site-header">
+    <a href="index.html" class="logo"><img class="logo-mark" src="images/logo.png" alt="" width="40" height="40">Nikki Andaya</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="photos.html" data-page="photos">Photos</a>
+      <a href="multimedia.html" data-page="multimedia">Multimedia</a>
     </nav>
-    <script src="script.js"></script>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main class="page">
+    <header class="page-head">
+      <p class="kicker" data-reveal>Selected work</p>
+      <h1 class="page-title display" data-reveal style="--d:80ms">Multimedia</h1>
+      <nav class="section-jump chips" data-reveal style="--d:160ms" aria-label="Sections"></nav>
+    </header>
+    <div class="mm-sections"></div>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span data-year></span> Nikki Andaya. All rights reserved.</span>
+    <span>Photo editing · Multimedia</span>
+  </footer>
+
+  <script src="js/gallery-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/multimedia.js"></script>
 </body>
 </html>

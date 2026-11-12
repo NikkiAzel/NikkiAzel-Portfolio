@@ -1,101 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NA | PORTFOLIO</title>
-    <link rel="icon" href="assets/logo/logo.png" type="image/png">
-    <link rel="stylesheet" href="style.css">
-<script>
-        // If they didn't start at the home page, instantly redirect them
-        if (!sessionStorage.getItem('enteredThroughHome')) {
-            window.location.replace('index.html');
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKKI ANDAYA | About</title>
+  <meta name="description" content="Nikki Andaya — photo editing and multimedia portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <script>
+    /* Runs before the page paints: first-visit intro + smooth cross-page transitions where supported */
+    (function () {
+      var d = document.documentElement;
+      try { if (!sessionStorage.getItem("na-intro")) { d.classList.add("show-intro"); sessionStorage.setItem("na-intro", "1"); } } catch (e) {}
+      if ("onpagereveal" in window) d.classList.add("vt");
+    })();
+  </script>
 </head>
-<body class="page-about home-bg-glow">
-    <header class="header">
-        <a href="index.html" class="header-logo">
-            <img src="assets/logo/logo.png" alt="My Logo">
-            <span class="logo-text">NIKKI AZEL</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="about.html" class="active">ABOUT</a></li>
-            <li><a href="photos.html">PHOTOS</a></li>
-            <li><a href="multimedia.html">MULTIMEDIA</a></li>
-        </ul>
-    </header>
+<body data-page="about">
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="intro" aria-hidden="true">
+    <img class="intro-logo" src="images/logo.png" alt="">
+    <div class="intro-name"><span style="--i:0">N</span><span style="--i:1">I</span><span style="--i:2">K</span><span style="--i:3">K</span><span style="--i:4">I</span><span class="gap"></span><span style="--i:6">A</span><span style="--i:7">N</span><span style="--i:8">D</span><span style="--i:9">A</span><span style="--i:10">Y</span><span style="--i:11">A</span></div>
+    <div class="intro-bar"></div>
+    <p class="intro-sub">Sculpture · Painting · Digital</p>
+  </div>
 
-    <main class="about-container">
-        <img src="assets/logo/logo.png" class="about-hero-logo" alt="Logo">
-        <h1 class="about-headline">ABOUT ME</h1>
-        
-        <div class="about-text-box">
-            <p class="about-text">I’m a multimedia artist who does a little bit of everything. I work with both digital and traditional mediums, including graphic design, video editing, painting, sculpture, and 3D printing.
-            <br><br>
-            I also specialize in photo editing for real estate, automotive, food, weddings, and product shots. Because of my background in Quality Assurance, I have a sharp eye for detail. I’m great at following specific client instructions and making sure every single image is consistent and polished.</p>
+  <header class="site-header">
+    <a href="index.html" class="logo"><img class="logo-mark" src="images/logo.png" alt="" width="40" height="40">Nikki Andaya</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="photos.html" data-page="photos">Photos</a>
+      <a href="multimedia.html" data-page="multimedia">Multimedia</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main class="page">
+    <section class="about-grid">
+      <div class="portrait reveal-clip" data-reveal><img src="images/about/nikki.webp" alt="Nikki Andaya"></div>
+      <div class="about-text">
+        <p class="kicker" data-reveal>About me</p>
+        <h1 class="about-title display" data-reveal style="--d:80ms">Hi, I'm Nikki Andaya</h1>
+        <p data-reveal style="--d:160ms">I’m a multimedia artist who does a little bit of everything. I work with both digital and traditional mediums, including graphic design, video editing, painting, sculpture, and 3D printing.</p>
+        <p data-reveal style="--d:220ms">I also specialize in photo editing for real estate, automotive, food, weddings, and product shots. Because of my background in Quality Assurance, I have a sharp eye for detail. I’m great at following specific client instructions and making sure every single image is consistent and polished.</p>
+        <div class="stats" data-reveal style="--d:280ms">
+          <div class="stat"><b>5+</b><span>Years editing</span></div>
+          <div class="stat"><b>1.2k</b><span>Photos delivered</span></div>
         </div>
-
-        <div class="contact-box">
-            <a href="https://www.linkedin.com/in/nikkiazel11/" target="_blank" class="linkedin-link">
-                <img src="assets/icons/icon-in.png" alt="LinkedIn" class="linkedin-icon">
-            </a>
+        <div class="chips" data-reveal style="--d:340ms">
+          <span class="chip">Photoshop</span><span class="chip">Lightroom</span><span class="chip">Premiere Pro</span>
+          <span class="chip">After Effects</span>
         </div>
+      </div>
+    </section>
 
-        <div class="skills-container">
-            <div class="software-section">
-                <h3 class="section-badge">SOFTWARE</h3>
-                <div class="skills-wrapper">
-                    <div class="skill-circle" data-percent="85" data-color="#31A8FF">
-                        <img src="assets/icons/icon-ps.png" alt="Photoshop">
-                        <span class="percent-text">0%</span>
-                    </div>
-                    <div class="skill-circle" data-percent="90" data-color="#31A8FF">
-                        <img src="assets/icons/icon-lr.png" alt="Lightroom">
-                        <span class="percent-text">0%</span>
-                    </div>
-                    <div class="skill-circle" data-percent="80" data-color="#9999FF">
-                        <img src="assets/icons/icon-pr.png" alt="Premiere">
-                        <span class="percent-text">0%</span>
-                    </div>
-                </div>
-            </div>
+    <section class="services">
+      <p class="kicker" data-reveal style="margin-bottom:14px">What I do</p>
+      <div class="service" data-reveal><span class="num">01</span><h3>Photo Editing</h3><p>Colour correction, retouching, sky replacement and clean, natural results.</p></div>
+      <div class="service" data-reveal><span class="num">02</span><h3>Real Estate HDR</h3><p>Bright, balanced interiors with true window views and straight verticals.</p></div>
+      <div class="service" data-reveal><span class="num">03</span><h3>Sculpture and Painting</h3><p>Original studio work — hand-made sculptures and paintings, from studies to finished pieces.</p></div>
+      <div class="service" data-reveal><span class="num">04</span><h3>Photo Quality Assurance</h3><p>Careful checks on every image against client instructions, catching errors and keeping whole sets consistent and polished before delivery.</p></div>
+    </section>
 
-            <div class="bar-skills-section">
-                <h3 class="section-badge">SKILLS</h3>
-                
-                <div class="bar-skill-row" data-percent="95">
-                    <div class="bar-skill-label">
-                        <img src="assets/icons/icon-brush.png" alt="Studio">
-                        <span>STUDIO</span>
-                    </div>
-                    <div class="bar-skill-track"><div class="bar-skill-fill" style="background: #FFD700;"></div></div>
-                    <span class="bar-skill-percent">0%</span>
-                </div>
+    <section style="text-align:center;margin-top:90px" data-reveal>
+      <h2 class="display" style="font-size:clamp(2.4rem,6vw,4.5rem);margin-bottom:20px">Let's work together</h2>
+      <a class="btn" href="mailto:azelki011@gmail.com?subject=Portfolio%20inquiry">Get in touch <span class="arrow">→</span></a>
+      <p style="margin-top:14px;color:var(--muted);font-size:.9rem">or email <a href="mailto:azelki011@gmail.com" style="color:var(--ink)">azelki011@gmail.com</a></p>
+    </section>
+  </main>
 
-                <div class="bar-skill-row" data-percent="65">
-                    <div class="bar-skill-label">
-                        <img src="assets/icons/icon-painting.png" alt="Graphic">
-                        <span>GRAPHIC</span>
-                    </div>
-                    <div class="bar-skill-track"><div class="bar-skill-fill" style="background: #FF5733;"></div></div>
-                    <span class="bar-skill-percent">0%</span>
-                </div>
+  <footer class="site-footer">
+    <span>© <span data-year></span> Nikki Andaya. All rights reserved.</span>
+    <span>Photo editing · Multimedia</span>
+  </footer>
 
-                <div class="bar-skill-row" data-percent="50">
-                    <div class="bar-skill-label">
-                        <img src="assets/icons/icon-video.png" alt="Video">
-                        <span>VIDEO</span>
-                    </div>
-                    <div class="bar-skill-track"><div class="bar-skill-fill" style="background: #31A8FF;"></div></div>
-                    <span class="bar-skill-percent">0%</span>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <footer class="footer footer-section">PORTFOLIO 2026</footer>
-    <script src="script.js"></script>
+  <script src="js/gallery-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

@@ -1,130 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NA | PORTFOLIO</title>
-    <link rel="icon" href="assets/logo/logo.png" type="image/png">
-    <link rel="stylesheet" href="style.css">
-<script>
-        // If they didn't start at the home page, instantly redirect them
-        if (!sessionStorage.getItem('enteredThroughHome')) {
-            window.location.replace('index.html');
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKKI ANDAYA | Photos</title>
+  <meta name="description" content="Nikki Andaya — photo editing and multimedia portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <script>
+    /* Runs before the page paints: first-visit intro + smooth cross-page transitions where supported */
+    (function () {
+      var d = document.documentElement;
+      try { if (!sessionStorage.getItem("na-intro")) { d.classList.add("show-intro"); sessionStorage.setItem("na-intro", "1"); } } catch (e) {}
+      if ("onpagereveal" in window) d.classList.add("vt");
+    })();
+  </script>
 </head>
-<body class="page-photos">
-    <header class="header">
-        <a href="index.html" class="header-logo">
-            <img src="assets/logo/logo.png" alt="My Logo">
-            <span class="logo-text">NIKKI AZEL</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="about.html">ABOUT</a></li>
-            <li><a href="photos.html" class="active">PHOTOS</a></li>
-            <li><a href="multimedia.html">MULTIMEDIA</a></li>
-        </ul>
-    </header>
+<body data-page="photos">
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="intro" aria-hidden="true">
+    <img class="intro-logo" src="images/logo.png" alt="">
+    <div class="intro-name"><span style="--i:0">N</span><span style="--i:1">I</span><span style="--i:2">K</span><span style="--i:3">K</span><span style="--i:4">I</span><span class="gap"></span><span style="--i:6">A</span><span style="--i:7">N</span><span style="--i:8">D</span><span style="--i:9">A</span><span style="--i:10">Y</span><span style="--i:11">A</span></div>
+    <div class="intro-bar"></div>
+    <p class="intro-sub">Sculpture · Painting · Digital</p>
+  </div>
 
-    <main class="snap-container">
-        <section class="snap-section" id="categories">
-            <div class="section-bg-overlay" id="bg-overlay-dash"></div>
-            <div class="vignette"></div>
-            <div class="category-grid">
-                <div class="category-header-wrapper">
-                    <img src="assets/icons/icon-camera.png" alt="Photos" class="category-main-icon">
-                    <div class="section-badge dashboard-badge">PHOTO CATEGORIES</div>
-                </div>
-
-                <a href="#before-after" class="cat-item" data-category="before-after"><div class="cat-icon-no-circle"><img src="assets/icons/icon-ba.png" alt="Before and After"></div><span class="cat-title">BEFORE & AFTER</span></a>
-                <a href="#real-estate" class="cat-item" data-category="real-estate"><div class="cat-icon-no-circle"><img src="assets/icons/icon-house.png" alt="Real Estate"></div><span class="cat-title">REAL ESTATE</span></a>
-                <a href="#automotive" class="cat-item" data-category="automotive"><div class="cat-icon-no-circle"><img src="assets/icons/icon-car.png" alt="Automotive"></div><span class="cat-title">AUTOMOTIVE</span></a>
-                <a href="#wedding" class="cat-item" data-category="wedding"><div class="cat-icon-no-circle"><img src="assets/icons/icon-ring.png" alt="Wedding"></div><span class="cat-title">WEDDING</span></a>
-                <a href="#food" class="cat-item" data-category="food"><div class="cat-icon-no-circle"><img src="assets/icons/icon-food.png" alt="Food"></div><span class="cat-title">FOOD</span></a>
-                <a href="#profile" class="cat-item" data-category="profile"><div class="cat-icon-no-circle"><img src="assets/icons/icon-profile.png" alt="People"></div><span class="cat-title">PEOPLE</span></a>
-                <a href="#product" class="cat-item" data-category="product"><div class="cat-icon-no-circle"><img src="assets/icons/icon-product.png" alt="Product"></div><span class="cat-title">PRODUCT</span></a>
-            </div>
-        </section>
-
-        <section class="snap-section" id="before-after">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-ba.png" class="gallery-icon" alt="Icon">
-                <h2>BEFORE & AFTER</h2>
-            </div>
-            <div class="slider-wrapper fluid-comparison comparison-slider-wrapper">
-                <img src="assets/photos/comparison/before-1.jpg" id="before-img" class="slider-img" alt="Before Image">
-                <div class="after-container" id="after-container">
-                    <img src="assets/photos/comparison/after-1.jpg" id="after-img" class="slider-img" alt="After Image">
-                </div>
-                <div class="comparison-line" id="comparison-line"></div>
-                <input type="range" min="0" max="100" value="50" class="slider-handle" id="comparison-slider">
-                
-                <button class="slider-btn btn-prev" id="ba-prev">&#10094;</button>
-                <button class="slider-btn btn-next" id="ba-next">&#10095;</button>
-            </div>
-        </section>
-
-        <section class="snap-section" id="real-estate">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-house.png" class="gallery-icon" alt="Icon">
-                <h2>REAL ESTATE</h2>
-            </div>
-            <div class="slider-wrapper"><button class="slider-btn btn-prev">&#10094;</button><img src="" class="slider-img" data-category="real-estate"><button class="slider-btn btn-next">&#10095;</button></div>
-        </section>
-
-        <section class="snap-section" id="automotive">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-car.png" class="gallery-icon" alt="Icon">
-                <h2>AUTOMOTIVE</h2>
-            </div>
-            <div class="slider-wrapper"><button class="slider-btn btn-prev">&#10094;</button><img src="" class="slider-img" data-category="automotive"><button class="slider-btn btn-next">&#10095;</button></div>
-        </section>
-
-        <section class="snap-section" id="wedding">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-ring.png" class="gallery-icon" alt="Icon">
-                <h2>WEDDING</h2>
-            </div>
-            <div class="slider-wrapper"><button class="slider-btn btn-prev">&#10094;</button><img src="" class="slider-img" data-category="wedding"><button class="slider-btn btn-next">&#10095;</button></div>
-        </section>
-
-        <section class="snap-section" id="food">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-food.png" class="gallery-icon" alt="Icon">
-                <h2>FOOD</h2>
-            </div>
-            <div class="slider-wrapper"><button class="slider-btn btn-prev">&#10094;</button><img src="" class="slider-img" data-category="food"><button class="slider-btn btn-next">&#10095;</button></div>
-        </section>
-
-        <section class="snap-section" id="profile">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-profile.png" class="gallery-icon" alt="Icon">
-                <h2>PEOPLE</h2>
-            </div>
-            <div class="slider-wrapper"><button class="slider-btn btn-prev">&#10094;</button><img src="" class="slider-img" data-category="profile"><button class="slider-btn btn-next">&#10095;</button></div>
-        </section>
-
-        <section class="snap-section" id="product">
-            <div class="gallery-header reveal-text">
-                <img src="assets/icons/icon-product.png" class="gallery-icon" alt="Icon">
-                <h2>PRODUCT</h2>
-            </div>
-            <div class="slider-wrapper"><button class="slider-btn btn-prev">&#10094;</button><img src="" class="slider-img" data-category="product"><button class="slider-btn btn-next">&#10095;</button></div>
-        </section>
-
-        <footer class="footer footer-section">PORTFOLIO 2026</footer>
-    </main>
-
-    <nav class="floating-nav" id="floating-nav">
-        <a href="#before-after"><img src="assets/icons/icon-ba.png" class="float-icon" alt="Before & After"></a>
-        <a href="#real-estate"><img src="assets/icons/icon-house.png" class="float-icon" alt="Real Estate"></a>
-        <a href="#automotive"><img src="assets/icons/icon-car.png" class="float-icon" alt="Automotive"></a>
-        <a href="#wedding"><img src="assets/icons/icon-ring.png" class="float-icon" alt="Wedding"></a>
-        <a href="#food"><img src="assets/icons/icon-food.png" class="float-icon" alt="Food"></a>
-        <a href="#profile"><img src="assets/icons/icon-profile.png" class="float-icon" alt="People"></a>
-        <a href="#product"><img src="assets/icons/icon-product.png" class="float-icon" alt="Product"></a>
+  <header class="site-header">
+    <a href="index.html" class="logo"><img class="logo-mark" src="images/logo.png" alt="" width="40" height="40">Nikki Andaya</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="photos.html" data-page="photos">Photos</a>
+      <a href="multimedia.html" data-page="multimedia">Multimedia</a>
     </nav>
-    <script src="script.js"></script>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="lobby-bg" aria-hidden="true"><div class="layer"></div><div class="layer"></div></div>
+
+  <main class="lobby">
+    <p class="kicker">Choose photo category</p>
+    <div class="stage" aria-label="Photo categories"></div>
+    <h1 class="cat-label" aria-live="polite"><span></span></h1>
+    <div class="lobby-controls">
+      <button class="round-btn prev" aria-label="Previous category">←</button>
+      <div class="dots"></div>
+      <button class="round-btn next" aria-label="Next category">→</button>
+    </div>
+    <p class="lobby-hint">Hover to preview · Click to open</p>
+  </main>
+
+  <script src="js/gallery-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/photos.js"></script>
 </body>
 </html>

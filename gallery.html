@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKKI ANDAYA | Photos</title>
+  <meta name="description" content="Nikki Andaya — photo editing and multimedia portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <script>
+    /* Runs before the page paints: first-visit intro + smooth cross-page transitions where supported */
+    (function () {
+      var d = document.documentElement;
+      try { if (!sessionStorage.getItem("na-intro")) { d.classList.add("show-intro"); sessionStorage.setItem("na-intro", "1"); } } catch (e) {}
+      if ("onpagereveal" in window) d.classList.add("vt");
+    })();
+  </script>
+</head>
+<body data-page="photos">
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="intro" aria-hidden="true">
+    <img class="intro-logo" src="images/logo.png" alt="">
+    <div class="intro-name"><span style="--i:0">N</span><span style="--i:1">I</span><span style="--i:2">K</span><span style="--i:3">K</span><span style="--i:4">I</span><span class="gap"></span><span style="--i:6">A</span><span style="--i:7">N</span><span style="--i:8">D</span><span style="--i:9">A</span><span style="--i:10">Y</span><span style="--i:11">A</span></div>
+    <div class="intro-bar"></div>
+    <p class="intro-sub">Sculpture · Painting · Digital</p>
+  </div>
+
+  <header class="site-header">
+    <a href="index.html" class="logo"><img class="logo-mark" src="images/logo.png" alt="" width="40" height="40">Nikki Andaya</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="photos.html" data-page="photos">Photos</a>
+      <a href="multimedia.html" data-page="multimedia">Multimedia</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main class="page">
+    <header class="gallery-head">
+      <a class="back-link" href="photos.html">← All categories</a>
+      <h1 class="gallery-title display"></h1>
+      <p class="gallery-blurb"></p>
+      <div class="chips"></div>
+    </header>
+
+    <section class="gallery-layout">
+      <div>
+        <h2 class="section-label">Gallery <small class="photo-count"></small></h2>
+        <div class="photo-grid"></div>
+      </div>
+
+      <div class="ba-col">
+        <h2 class="section-label">Before &amp; After <small>Drag to compare</small></h2>
+        <div class="ba">
+          <img class="ba-after no-fade" alt="After edit">
+          <img class="ba-before no-fade" alt="Before edit">
+          <div class="ba-handle"></div>
+          <span class="ba-tag before">Before</span>
+          <span class="ba-tag after">After</span>
+          <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison">
+        </div>
+        <div class="ba-pairs"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span data-year></span> Nikki Andaya. All rights reserved.</span>
+    <span>Photo editing · Multimedia</span>
+  </footer>
+
+  <script src="js/gallery-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

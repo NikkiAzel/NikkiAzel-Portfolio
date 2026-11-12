@@ -1,54 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NA | PORTFOLIO</title>
-    <link rel="icon" href="assets/logo/logo.png" type="image/png">
-    <link rel="stylesheet" href="style.css">
-
-<script>
-        // Give the user the "key" for this session
-        sessionStorage.setItem('enteredThroughHome', 'true');
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKKI ANDAYA | Home</title>
+  <meta name="description" content="Nikki Andaya — photo editing and multimedia portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png">
+  <script>
+    /* Runs before the page paints: first-visit intro + smooth cross-page transitions where supported */
+    (function () {
+      var d = document.documentElement;
+      try { if (!sessionStorage.getItem("na-intro")) { d.classList.add("show-intro"); sessionStorage.setItem("na-intro", "1"); } } catch (e) {}
+      if ("onpagereveal" in window) d.classList.add("vt");
+    })();
+  </script>
 </head>
-<body class="page-home">
-    <header class="header">
-        <a href="index.html" class="header-logo">
-            <img src="assets/logo/logo.png" alt="My Logo">
-            <span class="logo-text">NIKKI AZEL</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="index.html" class="active">HOME</a></li>
-            <li><a href="about.html">ABOUT</a></li>
-            <li><a href="photos.html">PHOTOS</a></li>
-            <li><a href="multimedia.html">MULTIMEDIA</a></li>
-        </ul>
-    </header>
+<body data-page="home">
+  <div class="page-transition" aria-hidden="true"></div>
+  <div class="intro" aria-hidden="true">
+    <img class="intro-logo" src="images/logo.png" alt="">
+    <div class="intro-name"><span style="--i:0">N</span><span style="--i:1">I</span><span style="--i:2">K</span><span style="--i:3">K</span><span style="--i:4">I</span><span class="gap"></span><span style="--i:6">A</span><span style="--i:7">N</span><span style="--i:8">D</span><span style="--i:9">A</span><span style="--i:10">Y</span><span style="--i:11">A</span></div>
+    <div class="intro-bar"></div>
+    <p class="intro-sub">Sculpture · Painting · Digital</p>
+  </div>
 
-    <main class="home-container">
-        <div class="magnet-logo"><img src="assets/logo/logo.png" alt="Hero Logo"></div>
-        <h1 class="hero-name">NIKKI AZEL ANDAYA</h1>
-        <h2 class="hero-title">MULTIMEDIA ARTIST</h2>
+  <header class="site-header">
+    <a href="index.html" class="logo"><img class="logo-mark" src="images/logo.png" alt="" width="40" height="40">Nikki Andaya</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="photos.html" data-page="photos">Photos</a>
+      <a href="multimedia.html" data-page="multimedia">Multimedia</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
 
-        <div class="home-icons">
-            <div class="icon-group">
-                <div class="icon-wrapper">
-                    <img src="assets/icons/icon-camera.png" alt="Photos Icon">
-                </div>
-                <a href="photos.html" class="icon-badge">PHOTOS</a>
-            </div>
-            
-            <div class="icon-group">
-                <div class="icon-wrapper">
-                    <img src="assets/icons/icon-tablet.png" alt="Multimedia Icon">
-                </div>
-                <a href="multimedia.html" class="icon-badge">MULTIMEDIA</a>
-            </div>
-        </div>
-    </main>
+  <main>
+    <section class="hero">
+      <p class="kicker" data-reveal>Sculpture · Painting · Photo editing · Multimedia</p>
+      <h1 class="hero-title display">
+        <span class="line"><span style="--i:0">Shaped by <span class="nowrap"><em class="trad">hand<svg class="brush" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 13 C 45 5, 110 3, 196 10"/></svg></em>,</span></span></span>
+        <span class="line"><span style="--i:1">perfected in <em class="digi">pixels</em>.</span></span>
+      </h1>
+      <p class="hero-sub" data-reveal style="--d:500ms">I'm Nikki Andaya, a studio artist working in clay, paint and pixels. The same eye that shapes a sculpture now shapes every photo, design and film I edit.</p>
+      <div class="hero-cta" data-reveal style="--d:650ms">
+        <a class="btn" href="photos.html">View photos <span class="arrow">→</span></a>
+        <a class="btn ghost" href="multimedia.html">Multimedia</a>
+      </div>
+    </section>
 
-    <footer class="footer">PORTFOLIO 2026</footer>
-    <script src="script.js"></script>
+    <section class="marquee" aria-hidden="true"><div class="marquee-track"></div></section>
+
+    <section class="split-links">
+      <a class="split-link reveal-clip" href="photos.html" data-reveal>
+        <img id="split-photos" alt="">
+        <div class="inner"><h2 class="display">Photos</h2><span class="arrow">↗</span></div>
+      </a>
+      <a class="split-link reveal-clip" href="multimedia.html" data-reveal style="--d:120ms">
+        <img id="split-mm" alt="">
+        <div class="inner"><h2 class="display">Multimedia</h2><span class="arrow">↗</span></div>
+      </a>
+    </section>
+  </main>
+  <script>
+    // Home-only: fill marquee + feature cards from data.js
+    document.addEventListener("DOMContentLoaded", function () {
+      var P = window.PORTFOLIO, imgs = [];
+      P.categories.forEach(function (c) { imgs.push(c.photos[0].thumb, c.photos[1].thumb); });
+      var html = imgs.map(function (s) { return '<img src="' + s + '" alt="" loading="lazy">'; }).join("");
+      document.querySelector(".marquee-track").innerHTML = html + html; // doubled for seamless loop
+      document.getElementById("split-photos").src = P.categories[1].photos[2].src;
+      document.getElementById("split-mm").src = P.multimedia[0].items[1].src;
+    });
+  </script>
+
+  <footer class="site-footer">
+    <span>© <span data-year></span> Nikki Andaya. All rights reserved.</span>
+    <span>Photo editing · Multimedia</span>
+  </footer>
+
+  <script src="js/gallery-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
