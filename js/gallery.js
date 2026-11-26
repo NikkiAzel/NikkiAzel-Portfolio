@@ -16,7 +16,7 @@
 
   // Mix the photos up: a fresh random order on every visit
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const isDrone = sub && sub.id === "drone";
+  const isDrone = !!(sub && sub.pairs); // before/after-only sub-categories
   const photos = showSubCards || isDrone ? [] : shuffle(sub ? cat.photos.filter((p) => p.sub === sub.id) : cat.photos);
 
   document.title = `NIKKI ANDAYA | ${cat.name}${sub ? " — " + sub.name : ""}`;
@@ -47,7 +47,7 @@
     wrapSubs.innerHTML = subs.map((s, i) => {
       const n = cat.photos.filter((p) => p.sub === s.id).length;
       return `<a class="sub-card reveal-clip" data-reveal style="--d:${i * 110}ms" href="gallery.html?cat=${cat.slug}&sub=${s.id}">
-        <img src="${s.cover}" alt="${s.name}"><span class="sub-name display">${s.name}</span><span class="sub-count">${s.id === "drone" ? (window.DRONE_PAIRS || []).length + " before & after" : n + " photos"}</span></a>`;
+        <img src="${s.cover}" alt="${s.name}"><span class="sub-name display">${s.name}</span><span class="sub-count">${s.pairs ? (window[s.pairs] || []).length + " before & after" : n + " photos"}</span></a>`;
     }).join("");
     grid.before(wrapSubs);
     document.querySelector(".gallery-layout").classList.add("subs-only");
@@ -91,7 +91,7 @@
   const range = ba.querySelector(".ba-range");
   const pairsWrap = document.querySelector(".ba-pairs");
   ba.dataset.wm = window.PORTFOLIO.watermark || "";
-  const pairs = isDrone ? (window.DRONE_PAIRS || []) : showSubCards ? [] : (cat.beforeAfter || []);
+  const pairs = isDrone ? (window[sub.pairs] || []) : showSubCards ? [] : (cat.beforeAfter || []);
 
   const setPos = (v) => ba.style.setProperty("--pos", v + "%");
   range.addEventListener("input", () => setPos(range.value));

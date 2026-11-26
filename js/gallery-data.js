@@ -3493,3 +3493,202 @@ window.DRONE_PAIRS = [
   "thumb": "images/photos/real-estate/thumbs/d12-after.webp"
  }
 ];
+
+/* Advanced edits before/after pairs (Real Estate → Before & After) */
+window.COMPARE_PAIRS = [
+ {
+  "before": "images/photos/real-estate/large/c01-before.webp",
+  "after": "images/photos/real-estate/large/c01-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c01-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c02-before.webp",
+  "after": "images/photos/real-estate/large/c02-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c02-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c03-before.webp",
+  "after": "images/photos/real-estate/large/c03-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c03-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c04-before.webp",
+  "after": "images/photos/real-estate/large/c04-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c04-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c05-before.webp",
+  "after": "images/photos/real-estate/large/c05-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c05-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c06-before.webp",
+  "after": "images/photos/real-estate/large/c06-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c06-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c07-before.webp",
+  "after": "images/photos/real-estate/large/c07-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c07-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c08-before.webp",
+  "after": "images/photos/real-estate/large/c08-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c08-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c09-before.webp",
+  "after": "images/photos/real-estate/large/c09-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c09-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c10-before.webp",
+  "after": "images/photos/real-estate/large/c10-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c10-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c11-before.webp",
+  "after": "images/photos/real-estate/large/c11-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c11-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c12-before.webp",
+  "after": "images/photos/real-estate/large/c12-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c12-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c13-before.webp",
+  "after": "images/photos/real-estate/large/c13-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c13-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c14-before.webp",
+  "after": "images/photos/real-estate/large/c14-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c14-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c15-before.webp",
+  "after": "images/photos/real-estate/large/c15-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c15-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c16-before.webp",
+  "after": "images/photos/real-estate/large/c16-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c16-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c17-before.webp",
+  "after": "images/photos/real-estate/large/c17-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c17-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c18-before.webp",
+  "after": "images/photos/real-estate/large/c18-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c18-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c19-before.webp",
+  "after": "images/photos/real-estate/large/c19-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c19-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c20-before.webp",
+  "after": "images/photos/real-estate/large/c20-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c20-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c21-before.webp",
+  "after": "images/photos/real-estate/large/c21-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c21-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c22-before.webp",
+  "after": "images/photos/real-estate/large/c22-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c22-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c23-before.webp",
+  "after": "images/photos/real-estate/large/c23-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c23-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c24-before.webp",
+  "after": "images/photos/real-estate/large/c24-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c24-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c25-before.webp",
+  "after": "images/photos/real-estate/large/c25-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c25-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c26-before.webp",
+  "after": "images/photos/real-estate/large/c26-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c26-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c27-before.webp",
+  "after": "images/photos/real-estate/large/c27-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c27-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c28-before.webp",
+  "after": "images/photos/real-estate/large/c28-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c28-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c29-before.webp",
+  "after": "images/photos/real-estate/large/c29-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c29-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c30-before.webp",
+  "after": "images/photos/real-estate/large/c30-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c30-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c31-before.webp",
+  "after": "images/photos/real-estate/large/c31-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c31-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c32-before.webp",
+  "after": "images/photos/real-estate/large/c32-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c32-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c33-before.webp",
+  "after": "images/photos/real-estate/large/c33-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c33-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c34-before.webp",
+  "after": "images/photos/real-estate/large/c34-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c34-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c35-before.webp",
+  "after": "images/photos/real-estate/large/c35-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c35-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c36-before.webp",
+  "after": "images/photos/real-estate/large/c36-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c36-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c37-before.webp",
+  "after": "images/photos/real-estate/large/c37-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c37-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c38-before.webp",
+  "after": "images/photos/real-estate/large/c38-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c38-after.webp"
+ },
+ {
+  "before": "images/photos/real-estate/large/c39-before.webp",
+  "after": "images/photos/real-estate/large/c39-after.webp",
+  "thumb": "images/photos/real-estate/thumbs/c39-after.webp"
+ }
+];

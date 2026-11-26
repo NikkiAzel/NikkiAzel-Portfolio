@@ -703,5 +703,6 @@ img.logo-mark { background: none; border-radius: 0; }
 .ba-only .ba-pairs button { width: 110px; }
 .ba-only .section-label { justify-content: center; gap: 14px; }
 
-.gallery-layout.subs-only { max-width: 1320px; }
+.gallery-layout.subs-only { max-width: 1100px; }
+.subs-only .sub-cards { grid-template-columns: repeat(2, 1fr); }
 .subs-only .section-label { justify-content: center; }

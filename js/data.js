@@ -88,7 +88,8 @@
     realEstateSubs: [
       { id: "interior", name: "Interiors", cover: "images/cards/re-interior.webp" },
       { id: "exterior", name: "Exteriors", cover: "images/cards/re-exterior.webp" },
-      { id: "drone", name: "Drone Shots", cover: "images/cards/re-drone.webp" },
+      { id: "drone", name: "Drone Shots", cover: "images/cards/re-drone.webp", pairs: "DRONE_PAIRS" },
+      { id: "comparison", name: "Before & After", cover: "images/cards/re-comparison.webp", pairs: "COMPARE_PAIRS" },
     ],
 
     // Which category sits in the middle of the lobby on page load (index above).
